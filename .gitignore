@@ -29,3 +29,7 @@ Thumbs.db
 *.pfx
 .tmp/
 temp/
+
+
+# Forge Workbench private local context (appended)
+.forge-workbench/
